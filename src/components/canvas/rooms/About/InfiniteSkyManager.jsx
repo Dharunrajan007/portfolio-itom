@@ -352,7 +352,7 @@ const IntroMilestone = ({ z, scrollProgressRef }) => {
                 anchorY="middle"
                 font="/fonts/RubikScribble-Regular.ttf"
             >
-                TOMASZ SZMAJDA
+                DHARUN RAJAN M
             </Text>
 
             {/* Subtitle - Brand (spreads right) */}
@@ -365,7 +365,7 @@ const IntroMilestone = ({ z, scrollProgressRef }) => {
                 anchorY="middle"
                 font="/fonts/CabinSketch-Regular.ttf"
             >
-                (ITOM)
+                AI &amp; DATA SCIENCE
             </Text>
 
             {/* Avatar on cloud - floating + spreads up-left */}
@@ -390,7 +390,7 @@ const IntroMilestone = ({ z, scrollProgressRef }) => {
                 font="/fonts/CabinSketch-Regular.ttf"
                 fontStyle="italic"
             >
-                "Crafting digital experiences
+                "I turn messy data into decisions —
             </Text>
 
             {/* Motto - Line 2 (spreads left) */}
@@ -404,7 +404,7 @@ const IntroMilestone = ({ z, scrollProgressRef }) => {
                 font="/fonts/CabinSketch-Regular.ttf"
                 fontStyle="italic"
             >
-                that push creative boundaries"
+                then build the app around it"
             </Text>
         </group>
     );
@@ -417,55 +417,58 @@ const AWARDS_DATA = {
     featured: {
         id: 'award-featured',
         layout: 'certificate_grid',
-        title: 'Featured Projects Collection',
+        title: 'Certifications & Profiles',
         items: [
-            { label: 'Featured - Awwwards', date: 'May 2025', image: '/textures/about/FEATURED.webp', url: 'https://awwwards.com' },
-            { label: 'Featured - CSS Design Awards', date: 'June 2025', image: '/textures/about/FEATURED.webp', url: 'https://cssdesignawards.com' },
-            { label: 'Featured - The FWA', date: 'July 2025', image: '/textures/about/FEATURED.webp', url: 'https://thefwa.com' },
-            { label: 'Featured - Behance', date: 'August 2025', image: '/textures/about/FEATURED.webp', url: 'https://behance.net' },
+            { label: '25 Days of Python — HackerRank', date: 'Sep 2025', image: '/textures/about/cert_blank.webp', url: 'https://www.hackerrank.com/profile/dharun9865m' },
+            { label: 'Project repositories — GitHub', date: 'ongoing', image: '/textures/about/cert_blank.webp', url: 'https://github.com/Dharunrajan007' },
         ],
         platformConfig: {
-            label: 'HONOR',
+            label: 'PROFILE',
             color: '#1a1a1a',
             icon: '⭐'
         }
     },
     sotd: {
-        id: 'award-sotd',
+        id: 'award-quiz',
         layout: 'certificate_grid',
-        title: 'Site of the Day Awards',
+        title: 'Competition Wins',
         items: [
-            { label: 'SOTD - GSAP', date: 'February 13, 2026', image: '/textures/about/SOTDAYYOUNGMULTIGSAP.webp', url: 'https://www.linkedin.com/posts/greensock_site-of-the-day-young-multi-this-immersive-activity-7427567524940017664-zU2n?utm_source=share&utm_medium=member_desktop&rcm=ACoAAE3TV6UBqXoaJXUN5-1s3ij6SQJwTRAcbCM' },
-            { label: 'SOTD - CSS Winner', date: 'January 24, 2026', image: '/textures/about/SOTDAYYOUNGMULTICSSWINNER.webp', url: 'https://www.csswinner.com/details/young-multi-official-experience/19045' },
-            { label: 'SOTD - Orpetron', date: 'January 29, 2026', image: '/textures/about/SOTDAYYOUNGMULTIORPETRON.webp', url: 'https://orpetron.com/sites/young-multi/' },
-            { label: 'SOTD - Design Nominess', date: 'February 17, 2026', image: '/textures/about/SOTDAYYOUNGMULTIDESIGNNOMINESS.webp', url: 'https://www.designnominees.com/sites/young-multi' }
+            { label: 'Winner — Technical Quiz, PSG NEXUS Symposium', date: 'PSG NEXUS', image: '/textures/about/cert_psgnexus.webp', url: 'https://www.linkedin.com/in/dharun-rajan-m-960532331' },
         ],
         platformConfig: {
-            label: 'AWARD',
+            label: 'WIN',
             color: '#1a1a1a',
             icon: '🏆'
         }
     },
     sotm: {
-        id: 'award-sotm',
+        id: 'award-hackathons',
         layout: 'certificate_grid',
-        title: 'Site of the Month Awards',
-        items: [],
+        title: '24-Hour Hackathons',
+        items: [
+            { label: '24-hour technical hackathon', date: 'participant', image: '/textures/about/cert_hackathon.webp', url: 'https://www.linkedin.com/in/dharun-rajan-m-960532331' },
+            { label: '24-hour technical hackathon', date: 'participant', image: '/textures/about/cert_hackathon.webp', url: 'https://www.linkedin.com/in/dharun-rajan-m-960532331' },
+            { label: '24-hour technical hackathon', date: 'participant', image: '/textures/about/cert_hackathon.webp', url: 'https://www.linkedin.com/in/dharun-rajan-m-960532331' },
+        ],
         platformConfig: {
-            label: 'AWARD',
+            label: 'HACK',
             color: '#1a1a1a',
-            icon: '📅'
+            icon: '⚡'
         }
     },
     other: {
-        id: 'award-other',
+        id: 'award-internships',
         layout: 'certificate_grid',
-        title: 'Other Awards',
-        items: [],
+        title: 'Internships',
+        items: [
+            { label: 'Data Analyst & Web Dev Intern — Power Move Solution', date: 'Dec 2025 - Jan 2026', image: '/textures/about/cert_blank.webp', url: 'https://www.linkedin.com/in/dharun-rajan-m-960532331' },
+            { label: 'Application Developer Intern — Kwontum', date: 'Jun - Jul 2025', image: '/textures/about/cert_blank.webp', url: 'https://www.linkedin.com/in/dharun-rajan-m-960532331' },
+            { label: 'Data Analyst Intern — Green Drive Mobility', date: 'Jun - Jul 2025', image: '/textures/about/cert_blank.webp', url: 'https://www.linkedin.com/in/dharun-rajan-m-960532331' },
+        ],
         platformConfig: {
-            label: 'PRESTIGE',
+            label: 'WORK',
             color: '#1a1a1a',
-            icon: '👑'
+            icon: '💼'
         }
     }
 };
@@ -673,7 +676,7 @@ const AwardsMilestone = ({ z, scrollProgressRef }) => {
                     anchorY="middle"
                     font="/fonts/CabinSketch-Bold.ttf"
                 >
-                    SOTD
+                    QUIZ
                 </Text>
                 {/* AWARD COUNT */}
                 <Text
@@ -734,7 +737,7 @@ const AwardsMilestone = ({ z, scrollProgressRef }) => {
                     anchorY="middle"
                     font="/fonts/CabinSketch-Bold.ttf"
                 >
-                    SOTM
+                    HACK
                 </Text>
                 {/* AWARD COUNT */}
                 <Text
@@ -794,7 +797,7 @@ const AwardsMilestone = ({ z, scrollProgressRef }) => {
                     anchorY="middle"
                     font="/fonts/CabinSketch-Bold.ttf"
                 >
-                    OTHER
+                    WORK
                 </Text>
                 {/* AWARD COUNT */}
                 <Text
@@ -824,8 +827,8 @@ const JourneyMilestone = ({ z, scrollProgressRef }) => {
     const freelanceRef = useRef();
 
     // Load textures
-    const uoTexture = useLoader(THREE.TextureLoader, '/textures/about/uowyspa.webp');
-    const freelanceTexture = useLoader(THREE.TextureLoader, '/textures/about/freelancewyspa.webp');
+    const uoTexture = useLoader(THREE.TextureLoader, '/textures/about/studyisland.webp');
+    const freelanceTexture = useLoader(THREE.TextureLoader, '/textures/about/workisland.webp');
 
     // Texture settings
     uoTexture.colorSpace = THREE.SRGBColorSpace;
@@ -915,7 +918,7 @@ const JourneyMilestone = ({ z, scrollProgressRef }) => {
                 anchorY="middle"
                 font="/fonts/CabinSketch-Regular.ttf"
             >
-                My path so far...
+                Study, work, and everything between
             </Text>
 
             {/* === UO ISLAND (Left) === */}
@@ -937,7 +940,7 @@ const JourneyMilestone = ({ z, scrollProgressRef }) => {
                     anchorY="middle"
                     font="/fonts/CabinSketch-Bold.ttf"
                 >
-                    2025-NOW
+                    2024-2028
                 </Text>
             </group>
 
@@ -960,7 +963,7 @@ const JourneyMilestone = ({ z, scrollProgressRef }) => {
                     anchorY="middle"
                     font="/fonts/CabinSketch-Bold.ttf"
                 >
-                    2023-NOW
+                    2025-NOW
                 </Text>
             </group>
         </group>
@@ -976,20 +979,20 @@ const JourneyMilestone = ({ z, scrollProgressRef }) => {
 // === EDYTUJ WYSOKOŚĆ TUTAJ (zmień wartość 'y' dla każdego balona) ===
 const BALLOON_CONFIG = [
     // Large balloons (main skills) - front and center
-    { texture: '/textures/about/reactduzybalon.webp', paintedTexture: '/textures/about/reactduzybalon_painted.webp', label: 'React', size: 'large', x: -2.5, y: 2, z: 0.3, phase: 0 },
-    { texture: '/textures/about/threejsduzybalon.webp', paintedTexture: '/textures/about/threejsduzybalon_painted.webp', label: 'Three.js', size: 'large', x: 2.5, y: 2.5, z: 0.2, phase: 1.5 },
-    { texture: '/textures/about/GSAPduzybalon.webp', paintedTexture: '/textures/about/GSAPduzybalon_painted.webp', label: 'GSAP', size: 'large', x: 0, y: 3, z: 0.5, phase: 3 },
+    { texture: '/textures/about/pythonbalon.webp', paintedTexture: '/textures/about/pythonbalon_painted.webp', label: 'Python', size: 'large', x: -2.5, y: 2, z: 0.3, phase: 0 },
+    { texture: '/textures/about/sqlbalon.webp', paintedTexture: '/textures/about/sqlbalon_painted.webp', label: 'SQL', size: 'large', x: 2.5, y: 2.5, z: 0.2, phase: 1.5 },
+    { texture: '/textures/about/powerbibalon.webp', paintedTexture: '/textures/about/powerbibalon_painted.webp', label: 'Power BI', size: 'large', x: 0, y: 3, z: 0.5, phase: 3 },
 
     // Medium balloons - scattered around
-    { texture: '/textures/about/JSSREDNIBALON.webp', paintedTexture: '/textures/about/JSSREDNIBALON_painted.webp', label: 'JavaScript', size: 'medium', x: -4, y: 1, z: -0.3, phase: 0.8 },
-    { texture: '/textures/about/csssrednibalon.webp', paintedTexture: '/textures/about/csssrednibalon_painted.webp', label: 'CSS', size: 'medium', x: 4, y: 1.5, z: -0.2, phase: 2.2 },
-    { texture: '/textures/about/nextjssrednibalon.webp', paintedTexture: '/textures/about/nextjssrednibalon_painted.webp', label: 'Next.js', size: 'medium', x: 0, y: 0.5, z: -0.4, phase: 4 },
+    { texture: '/textures/about/reactduzybalon.webp', paintedTexture: '/textures/about/reactduzybalon_painted.webp', label: 'React', size: 'medium', x: -4, y: 1, z: -0.3, phase: 0.8 },
+    { texture: '/textures/about/excelbalon.webp', paintedTexture: '/textures/about/excelbalon_painted.webp', label: 'Excel', size: 'medium', x: 4, y: 1.5, z: -0.2, phase: 2.2 },
+    { texture: '/textures/about/JSSREDNIBALON.webp', paintedTexture: '/textures/about/JSSREDNIBALON_painted.webp', label: 'JavaScript', size: 'medium', x: 0, y: 0.5, z: -0.4, phase: 4 },
 
     // Small balloons - background accents
     { texture: '/textures/about/htmlmalybalon.webp', paintedTexture: '/textures/about/htmlmalybalon_painted.webp', label: 'HTML', size: 'small', x: -5.5, y: 2.5, z: -0.8, phase: 1.2 },
     { texture: '/textures/about/gitmalybalon.webp', paintedTexture: '/textures/about/gitmalybalon_painted.webp', label: 'Git', size: 'small', x: 5.5, y: 3, z: -0.7, phase: 2.8 },
-    { texture: '/textures/about/figmamalybalon.webp', paintedTexture: '/textures/about/figmamalybalon_painted.webp', label: 'Figma', size: 'small', x: -3, y: 4.5, z: -0.5, phase: 3.5 },
-    { texture: '/textures/about/firebasemalybalon.webp', paintedTexture: '/textures/about/firebasemalybalon_painted.webp', label: 'Firebase', size: 'small', x: 3.5, y: 4, z: -0.6, phase: 4.5 },
+    { texture: '/textures/about/vitebalon.webp', paintedTexture: '/textures/about/vitebalon_painted.webp', label: 'Vite', size: 'small', x: -3, y: 4.5, z: -0.5, phase: 3.5 },
+    { texture: '/textures/about/aitoolsbalon.webp', paintedTexture: '/textures/about/aitoolsbalon_painted.webp', label: 'AI Tools', size: 'small', x: 3.5, y: 4, z: -0.6, phase: 4.5 },
 ];
 
 // Size multipliers for balloon categories
@@ -1038,8 +1041,13 @@ const SkillBalloon = ({ config, revealFactorRef, spreadFactorRef, timeRef }) => 
     // LEGACY FIX: Use original aspect ratios from BALLOON_CONFIG or hardcoded for categories
     const legacyAspects = {
         'reactduzybalon.webp': 736 / 1447,
-        'threejsduzybalon.webp': 1141 / 1964,
-        'GSAPduzybalon.webp': 1.0, // GSAP balloon is square
+        // Generated balloons (scripts/gen_dharun_about_textures.js) are 512x1024
+        'pythonbalon.webp': 0.5,
+        'sqlbalon.webp': 0.5,
+        'powerbibalon.webp': 0.5,
+        'excelbalon.webp': 0.5,
+        'vitebalon.webp': 0.5,
+        'aitoolsbalon.webp': 0.5,
         'default_small_medium': 631 / 1482 // Common ratio for others
     };
     
@@ -1411,7 +1419,7 @@ const SkillsMilestone = ({ z, scrollProgressRef }) => {
                 anchorY="middle"
                 font="/fonts/CabinSketch-Regular.ttf"
             >
-                Technologies I love working with
+                The tools I work with every day
             </Text>
 
             {/* === FLOATING BALLOONS === */}

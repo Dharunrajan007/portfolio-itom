@@ -1,8 +1,13 @@
 import { createClient } from '@sanity/client';
+
+// Placeholder project id. While this value is unchanged every room falls back to
+// its hardcoded data instead of fetching a CMS. Replace with a real Sanity
+// project id to switch the site over to CMS-driven content.
+export const SANITY_PROJECT_ID = 'not-configured';
 import { createImageUrlBuilder } from '@sanity/image-url';
 
 export const sanityClient = createClient({
-    projectId: 'kv5wjjmj', // Zostanie uzupełnione po utworzeniu projektu w Sanity
+    projectId: SANITY_PROJECT_ID, // Set this once a Sanity project exists; until then the hardcoded fallbacks are used
     dataset: 'production',
     useCdn: true, // `false` dla środowiska dev, `true` dla produkcji żeby było szybciej
     apiVersion: '2024-03-01', // aktualna data API

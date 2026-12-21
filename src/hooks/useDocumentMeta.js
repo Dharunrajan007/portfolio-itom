@@ -12,28 +12,28 @@ import { useScene } from '../context/SceneContext';
 const ROOM_META = {
     null: {
         path: '/',
-        title: 'ITom — Creative 3D Portfolio',
-        description: 'Interactive 3D developer portfolio by Tomasz "ITom" Szmajda. Explore WebGL experiments, React projects & GSAP animations in a hand-drawn gallery.',
+        title: 'Dharun Rajan M — AI & Data Science Portfolio',
+        description: 'Interactive 3D portfolio of Dharun Rajan M — AI & Data Science student, data analyst and web developer. Explore dashboards, React projects and AI experiments in a hand-drawn gallery.',
     },
     about: {
         path: '/about',
-        title: 'About Me — ITom Portfolio',
-        description: 'Learn about Tomasz "ITom" Szmajda — a creative frontend developer specializing in 3D web experiences, React, Three.js, and GSAP animations.',
+        title: 'About Me — Dharun Rajan M',
+        description: 'Learn about Dharun Rajan M — a B.Tech AI & Data Science student working across data analysis, Power BI dashboards, React development and AI-assisted workflows.',
     },
     gallery: {
         path: '/gallery',
-        title: 'Gallery & Projects — ITom Portfolio',
-        description: 'Browse the interactive 3D gallery of web development projects by ITom. Each project is displayed as a hand-drawn card you can flip and explore.',
+        title: 'Gallery & Projects — Dharun Rajan M',
+        description: 'Browse the interactive 3D gallery of data, AI and web development projects by Dharun Rajan M. Each project is displayed as a hand-drawn card you can flip and explore.',
     },
     studio: {
         path: '/studio',
-        title: 'The Studio — ITom Portfolio',
-        description: 'Explore ITom\'s content studio — YouTube videos, blog posts, and TikToks displayed on floating monitors in an immersive 3D space.',
+        title: 'The Resume — Dharun Rajan M',
+        description: 'Internships, freelance work, education and competition wins of Dharun Rajan M, displayed on floating monitors in an immersive 3D space.',
     },
     contact: {
         path: '/contact',
-        title: 'Contact — ITom Portfolio',
-        description: 'Get in touch with Tomasz "ITom" Szmajda. Find social media links and contact information in this interactive 3D contact room.',
+        title: 'Contact — Dharun Rajan M',
+        description: 'Get in touch with Dharun Rajan M. Find social media links and contact information in this interactive 3D contact room.',
     },
 };
 
@@ -82,12 +82,12 @@ export function useDocumentMeta() {
         if (ogDesc) ogDesc.setAttribute('content', meta.description);
 
         const ogUrl = document.querySelector('meta[property="og:url"]');
-        if (ogUrl) ogUrl.setAttribute('content', `https://itomdev.com${meta.path}`);
+        if (ogUrl) ogUrl.setAttribute('content', `https://dharunrajan.pages.dev${meta.path}`);
 
         // Update canonical link to ensure virtual routes are correctly indexable as separate pages
         const canonicalTag = document.querySelector('link[rel="canonical"]');
         if (canonicalTag) {
-            canonicalTag.setAttribute('href', `https://itomdev.com${meta.path}`);
+            canonicalTag.setAttribute('href', `https://dharunrajan.pages.dev${meta.path}`);
         }
 
         // Push to browser history (only if not handling a popstate event and room actually changed)

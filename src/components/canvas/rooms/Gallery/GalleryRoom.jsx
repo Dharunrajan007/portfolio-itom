@@ -36,40 +36,58 @@ export const GALLERY_INTERACTION_AUDIO_SETTINGS = {
 // Define the unique projects and their textures
 const FALLBACK_PROJECTS = [
     {
-        id: 'monetune',
-        title: 'MONETUNE',
-        front: '/textures/gallery/monetuneprzod.webp',
-        painted: '/textures/gallery/monetuneprzod_painted.webp',
-        url: 'https://monetune.pl',
-        description: 'MoneTune is a step-by-step blueprint that teaches beginners how to generate passive income using AI-created music. Without any musical skills, you will learn how to easily produce professional tracks, publish them on platforms like Spotify, and monetize your digital assets.',
-        techStack: ['/textures/gallery/wordpresslogo.webp', '/textures/gallery/elementorlogo.webp', '/textures/gallery/phplogo.webp', '/textures/gallery/csslogo.webp']
+        id: 'cargotrade',
+        title: 'CARGO & TRADE',
+        front: '/textures/gallery/cargotrade_front.webp',
+        painted: '/textures/gallery/cargotrade_front_painted.webp',
+        url: 'https://cargotradesolutions.com',
+        description: 'A professional business website and digital brand for Cargo & Trade Solutions Pvt. Ltd., covering global sourcing, procurement, logistics and international trade. I structured the service, market, process and business-inquiry sections with a responsive UI, wrote the site content and brand messaging for a B2B audience, and built in performance, accessibility, SEO, WhatsApp contact and a Book a Call lead-generation flow.',
+        techStack: ['/textures/gallery/htmllogo.webp', '/textures/gallery/csslogo.webp', '/textures/gallery/jslogo.webp']
     },
     {
-        id: 'timber',
-        title: 'TIMBERKITTY',
-        front: '/textures/gallery/timberkittyprzod.webp',
-        painted: '/textures/gallery/timberkittyprzod_painted.webp',
-        url: 'https://timberkitty.netlify.app',
-        description: 'TimberKitty is an addictive, free-to-play browser arcade game built in pure JavaScript. Players control a lumberjack cat to chop wood, save birds, complete daily missions, and compete on global leaderboards.',
-        techStack: ['/textures/gallery/jslogo.webp', '/textures/gallery/htmllogo.webp', '/textures/gallery/csslogo.webp', '/textures/gallery/firebaselogo.webp']
+        id: 'signlanguage',
+        title: 'SIGN LANGUAGE',
+        front: '/textures/gallery/signlanguage_front.webp',
+        painted: '/textures/gallery/signlanguage_front_painted.webp',
+        url: 'https://github.com/Dharunrajan007/sign-language-interpreter',
+        description: 'A real-time sign language interpreter built with MediaPipe, TensorFlow and Flask. It tracks hand landmarks from a webcam feed, classifies signs live, and supports registering custom signs so the vocabulary can be extended without retraining from scratch.',
+        techStack: ['/textures/gallery/pythonlogo.webp', '/textures/gallery/tflogo.webp', '/textures/gallery/flasklogo.webp']
     },
     {
-        id: 'young',
-        title: 'YOUNG MULTI',
-        front: '/textures/gallery/youngmultiprzod.webp',
-        painted: '/textures/gallery/youngmultiprzod_painted.webp',
-        url: 'https://young-multi-strona.netlify.app',
-        description: 'A sleek, modern concept website dedicated to the Polish rapper and creator Young Multi. It serves as a promotional landing page designed to highlight his personal brand, music, and online presence.',
-        techStack: ['/textures/gallery/reactlogo.webp', '/textures/gallery/tailwindlogo.webp', '/textures/gallery/htmllogo.webp', '/textures/gallery/netlifylogo.webp']
+        id: 'screensnap',
+        title: 'SCREEN SNAP',
+        front: '/textures/gallery/screensnap_front.webp',
+        painted: '/textures/gallery/screensnap_front_painted.webp',
+        url: 'https://github.com/Dharunrajan007/Screen-Snap',
+        description: 'A mobile-friendly progressive web app that organises screenshots for you. It reads share-sheet context to work out where a screenshot came from, then runs OCR and ranks the extracted keywords to file and surface the right image later.',
+        techStack: ['/textures/gallery/pwalogo.webp', '/textures/gallery/ocrlogo.webp', '/textures/gallery/jslogo.webp']
     },
     {
-        id: 'bio',
-        title: 'BIO',
-        front: '/textures/gallery/bioprzod.webp',
-        painted: '/textures/gallery/bioprzod_painted.webp',
-        url: 'https://tomkingbio.netlify.app',
-        description: 'A fast, modern personal bio page serving as a central hub for my digital footprint. It showcases my latest coding projects, web development services, YouTube videos, and recommended music artists.',
-        techStack: ['/textures/gallery/htmllogo.webp', '/textures/gallery/csslogo.webp', '/textures/gallery/jslogo.webp', '/textures/gallery/netlifylogo.webp']
+        id: 'dairytracker',
+        title: 'DAIRY TRACKER',
+        front: '/textures/gallery/dairytracker_front.webp',
+        painted: '/textures/gallery/dairytracker_front_painted.webp',
+        url: 'https://github.com/Dharunrajan007/Smart-library1',
+        description: 'A daily dairy tracker with a reporting dashboard, built from what I learned during a dairy farm internship. It logs daily production and costs and turns them into the handful of numbers an owner actually needs to make decisions.',
+        techStack: ['/textures/gallery/jslogo.webp', '/textures/gallery/htmllogo.webp', '/textures/gallery/excellogo.webp']
+    },
+    {
+        id: 'ecosystem',
+        title: 'ECOSYSTEM MODEL',
+        front: '/textures/gallery/ecosystem_front.webp',
+        painted: '/textures/gallery/ecosystem_front_painted.webp',
+        url: 'https://github.com/Dharunrajan007/Computational-Ecosystem-Degradation-Modeling-Platform',
+        description: 'A computational platform for modelling ecosystem degradation. It runs scenario simulations over environmental parameters and visualises how a system drifts over time, so the trade-offs between interventions are visible rather than hypothetical.',
+        techStack: ['/textures/gallery/jslogo.webp', '/textures/gallery/pythonlogo.webp']
+    },
+    {
+        id: 'multimedia',
+        title: 'MULTIMEDIA LAB',
+        front: '/textures/gallery/multimedia_front.webp',
+        painted: '/textures/gallery/multimedia_front_painted.webp',
+        url: 'https://github.com/Dharunrajan007/Multimedia-Modeling-platform',
+        description: 'A TypeScript platform for multimedia modelling experiments, with interactive previews of each model and a typed pipeline from input through transformation to rendered output.',
+        techStack: ['/textures/gallery/tslogo.webp', '/textures/gallery/vitelogo.webp', '/textures/gallery/reactlogo.webp']
     },
 ];
 

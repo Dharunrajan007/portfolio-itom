@@ -104,7 +104,7 @@ const StoryMilestone = ({
         switch (type) {
             case 'intro':
                 return {
-                    titleSize: 1.8,
+                    titleSize: 1.3,
                     titleColor: '#1a1a1a',
                     subtitleSize: 0.4,
                     subtitleColor: '#4a4a4a',

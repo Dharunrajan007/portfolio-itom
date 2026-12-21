@@ -7,7 +7,7 @@ export default defineConfig({
   name: 'default',
   title: 'portfolio-itom',
 
-  projectId: 'kv5wjjmj',
+  projectId: 'not-configured',
   dataset: 'production',
 
   plugins: [
